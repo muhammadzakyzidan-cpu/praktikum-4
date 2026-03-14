@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaky Daffa — Web Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+
+  <nav class="navbar">
+    <a href="#home" class="navbar__logo">
+      <span class="logo-icon">&#9670;</span>
+      <span class="logo-text">WebZaky</span>
+    </a>
+
+    <ul class="navbar__links">
+      <li><a href="#home"      class="nav-link">Home</a></li>
+      <li><a href="#about"     class="nav-link">About</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#contact"   class="nav-link">Contact</a></li>
+      <li class="nav-close-item">
+        <label for="nav-toggle" class="nav-close" aria-label="Tutup menu">&#10005;</label>
+      </li>
+    </ul>
+
+    <div class="navbar__cta">
+      <button id="dark-toggle" class="dark-btn">🌙 Dark Mode</button>
+      <a href="#contact" class="btn-primary">Hire Me</a>
+    </div>
+
+    <label for="nav-toggle" class="hamburger" aria-label="Buka menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+  </nav>
+
+  <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
+
+
+  <!-- ══════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <span class="hero__badge">&#9679;&nbsp; Available for Work</span>
+      <h1 class="hero__title">
+        Hi, saya <span class="highlight">Muhammad Zaky Daffa Aqilah</span><br>
+        Web Developer
+      </h1>
+      <p class="hero__desc">
+        Saya membangun website yang cepat, responsif, dan tampak profesional.
+        Mari buat sesuatu yang luar biasa bersama.
+      </p>
+      <div class="hero__actions">
+        <a href="#portfolio" class="btn-primary">Lihat Portfolio</a>
+        <a href="#contact"   class="btn-outline">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span class="scroll-dot"></span>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+
+      <div class="about__grid">
+        <div class="about__image-wrap">
+          <div class="about__avatar"><img src="profil.jpeg"></div>
+          <div class="about__avatar-ring"></div>
+          <div class="about__badge-float">&#128187; Full Stack</div>
+        </div>
+
+        <div class="about__body">
+          <span class="section-label">Tentang Saya</span>
+          <h2 class="section-title">Passionate Developer<br>&amp; Problem Solver</h2>
+          <p class="about__para">Saya adalah seorang web developer dengan pengalaman membangun berbagai proyek web modern. Fokus pada antarmuka yang bersih, cepat, dan mudah digunakan.</p>
+          <p class="about__para">Dengan pendekatan berpusat pada pengguna, saya selalu menghadirkan solusi teknis yang tidak hanya berfungsi, tetapi juga memberikan pengalaman yang menyenangkan.</p>
+
+          <div class="about__stats">
+            <div class="stat-box"><strong>12+</strong><span>Proyek Selesai</span></div>
+            <div class="stat-box"><strong>3+</strong><span>Tahun Pengalaman</span></div>
+            <div class="stat-box"><strong>8+</strong><span>Teknologi</span></div>
+          </div>
+
+          <div class="skill-chips">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">React</span>
+            <span class="chip">Git</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">Figma</span>
+            <span class="chip">Tailwind</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-section">
+        <h3 class="skills-heading">Keahlian Teknis</h3>
+        <div class="skills__grid">
+          <div class="skill-card">
+            <div class="skill-card__icon">&#128195;</div>
+            <h4>HTML5</h4>
+            <p>Semantic markup, aksesibilitas, dan struktur dokumen yang baik.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">&#127912;</div>
+            <h4>CSS3</h4>
+            <p>Flexbox, Grid, animasi, dan responsive design untuk semua layar.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">&#9889;</div>
+            <h4>JavaScript</h4>
+            <p>DOM manipulation, Fetch API, dan logika interaktif modern.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">&#128279;</div>
+            <h4>Git &amp; GitHub</h4>
+            <p>Version control, branching, dan kolaborasi tim secara profesional.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">&#9881;</div>
+            <h4>React</h4>
+            <p>Component-based development dengan hooks dan state management.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">&#128640;</div>
+            <h4>Performance</h4>
+            <p>Optimasi loading, image compression, dan Core Web Vitals.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SECTION-BARU
+  ══════════════════════════════════════ -->
+  <section class="counter-section">
+  <h2>Berapa Kali Kamu Minum Air Hari Ini?</h2>
+  <div class="counter-container">
+    <button id="btn-kurang" class="counter-btn">−</button>
+    <span id="angka-counter">0</span>
+    <button id="btn-tambah" class="counter-btn">+</button>
+  </div>
+  <p id="counter-pesan">Yuk mulai minum air!</p>
+</section>
+
+<section class="form-section">
+  <h2>Hubungi Kami</h2>
+  <div class="form-container">
+    <input type="text" id="input-nama" placeholder="Nama lengkap" />
+    <input type="email" id="input-email" placeholder="Alamat email" />
+    <textarea id="input-pesan" placeholder="Pesan kamu..." rows="4"></textarea>
+    <button id="btn-kirim">Kirim Pesan</button>
+    <div id="form-feedback" class="feedback hidden"></div>
+  </div>
+</section>
+
+
+  <!-- ══════════════════════════════════
+       PORTFOLIO
+  ══════════════════════════════════════ -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <span class="section-label center-label">Karya Saya</span>
+      <h2 class="section-title text-center">Portfolio</h2>
+      <p class="section-sub text-center">Beberapa proyek yang telah saya kerjakan</p>
+
+      <div class="portfolio__grid">
+
+        <div class="project-card">
+          <div class="project-card__thumb thumb--a">
+            <div class="thumb__inner"><span class="thumb__emoji">&#128202;</span><span class="thumb__label">Dashboard</span></div>
+            <div class="project-card__hover">
+              <a href="#" class="btn-ghost-sm">&#128279; Demo</a>
+              <a href="#" class="btn-ghost-sm">&#128196; Code</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-tag">React · Tailwind</span>
+            <h3>Dashboard Analytics</h3>
+            <p>Aplikasi web dashboard untuk visualisasi data analitik bisnis secara real-time.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__thumb thumb--b">
+            <div class="thumb__inner"><span class="thumb__emoji">&#127760;</span><span class="thumb__label">Landing Page</span></div>
+            <div class="project-card__hover">
+              <a href="#" class="btn-ghost-sm">&#128279; Demo</a>
+              <a href="#" class="btn-ghost-sm">&#128196; Code</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-tag">HTML · CSS · JS</span>
+            <h3>Landing Page UMKM</h3>
+            <p>Landing page modern untuk produk UMKM lokal dengan desain SEO-friendly.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__thumb thumb--c">
+            <div class="thumb__inner"><span class="thumb__emoji">&#127780;</span><span class="thumb__label">Weather App</span></div>
+            <div class="project-card__hover">
+              <a href="#" class="btn-ghost-sm">&#128279; Demo</a>
+              <a href="#" class="btn-ghost-sm">&#128196; Code</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-tag">JavaScript · API</span>
+            <h3>Weather App</h3>
+            <p>Aplikasi cuaca real-time dengan data dari OpenWeather API.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__thumb thumb--d">
+            <div class="thumb__inner"><span class="thumb__emoji">&#9989;</span><span class="thumb__label">Todo App</span></div>
+            <div class="project-card__hover">
+              <a href="#" class="btn-ghost-sm">&#128279; Demo</a>
+              <a href="#" class="btn-ghost-sm">&#128196; Code</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-tag">React · Node.js</span>
+            <h3>Todo Full Stack</h3>
+            <p>Aplikasi manajemen tugas dengan backend Node.js dan database lokal.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__thumb thumb--e">
+            <div class="thumb__inner"><span class="thumb__emoji">&#127775;</span><span class="thumb__label">Portfolio</span></div>
+            <div class="project-card__hover">
+              <a href="#" class="btn-ghost-sm">&#128279; Demo</a>
+              <a href="#" class="btn-ghost-sm">&#128196; Code</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-tag">CSS · Animation</span>
+            <h3>Portfolio Template</h3>
+            <p>Template portfolio kreatif dengan animasi CSS murni tanpa library tambahan.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__thumb thumb--f">
+            <div class="thumb__inner"><span class="thumb__emoji">&#10067;</span><span class="thumb__label">Quiz App</span></div>
+            <div class="project-card__hover">
+              <a href="#" class="btn-ghost-sm">&#128279; Demo</a>
+              <a href="#" class="btn-ghost-sm">&#128196; Code</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-tag">JS · LocalStorage</span>
+            <h3>Quiz Application</h3>
+            <p>Aplikasi kuis interaktif dengan timer, skor, dan penyimpanan lokal.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <span class="section-label center-label">Hubungi Saya</span>
+      <h2 class="section-title text-center">Mari Berkolaborasi</h2>
+      <p class="section-sub text-center">Punya proyek menarik? Saya siap membantu mewujudkannya.</p>
+
+      <div class="contact__grid">
+
+        <div class="contact__info">
+          <div class="contact-item">
+            <span class="contact-icon">&#9993;</span>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:zakydaffa0603@gmail.com" target="_blank" class="contact-value">zakydaffa0603@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">&#128241;</span>
+            <div>
+              <span class="contact-label">WhatsApp</span>
+              <a href="https://wa.me/6282281385592" target="_blank" class="contact-value">+62 822-8138-5592</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">&#127759;</span>
+            <div>
+              <span class="contact-label">Lokasi</span>
+              <a href="https://www.google.com/maps/place/Medan,+Kota+Medan,+Sumatera+Utara/@3.6422715,98.504675,11z/data=!3m1!4b1!4m6!3m5!1s0x303131cc1c3eb2fd:0x23d431c8a6908262!8m2!3d3.5951956!4d98.6722227!16zL20vMDFfZF9u?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact-value">Indonesia</span>
+            </div>
+          </div>
+          <div class="social-row">
+            <a href="https://www.instagram.com/zakydaffa6/" target="_blank" class="social-pill">Instagram</a>
+          </div>
+        </div>
+
+        <form class="contact__form" action="#contact" method="get">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Nama Lengkap</label>
+              <input type="text" id="fname" name="name" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" name="email" placeholder="email@contoh.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subjek</label>
+            <input type="text" id="fsubject" name="subject" placeholder="Topik pesan Anda">
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Pesan</label>
+            <textarea id="fmessage" name="message" rows="5" placeholder="Ceritakan proyek atau kebutuhan Anda..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Kirim Pesan &rarr;</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__logo">
+        <span class="logo-icon">&#9670;</span>
+        <span class="logo-text">WebZaky</span>
+      </div>
+      <p class="footer__copy">&copy; 2026 Muhammad Zaky Daffa Aqilah &mdash; Dibuat dengan HTML &amp; CSS murni.</p>
+      <nav class="footer__nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
